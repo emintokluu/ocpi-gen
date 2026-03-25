@@ -1,0 +1,42 @@
+{
+  "name": "ocpi-gen",
+  "version": "1.0.0",
+  "description": "TypeScript type generator for the OCPI 2.2.1 protocol — parses AsciiDoc spec files and emits fully typed interfaces and enums with JSDoc.",
+  "main": "dist/cli.js",
+  "bin": {
+    "ocpi-gen": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/cli.ts",
+    "generate": "ts-node src/cli.ts --types-dir ./output/ocpi-2.2.1 --spec-dir ..",
+    "start": "node dist/cli.js"
+  },
+  "keywords": [
+    "ocpi",
+    "ocpi-2.2.1",
+    "ev-charging",
+    "codegen",
+    "asciidoc",
+    "typescript",
+    "type-generator"
+  ],
+  "license": "MIT",
+  "author": "Emin Toklu <emintoklu@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/emintokluu/ocpi-gen.git"
+  },
+  "bugs": {
+    "url": "https://github.com/emintokluu/ocpi-gen/issues"
+  },
+  "homepage": "https://github.com/emintokluu/ocpi-gen#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.0"
+  }
+}
